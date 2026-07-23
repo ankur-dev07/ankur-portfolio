@@ -1,39 +1,3 @@
-"use client";
-
-import { useEffect, useRef } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
-import {
-  SiHtml5,
-  SiCss3,
-  SiJavascript,
-  SiTypescript,
-  SiReact,
-  SiNextdotjs,
-  SiThreedotjs,
-  SiGreensock,
-  SiTailwindcss,
-  SiNodedotjs,
-} from "react-icons/si";
-
-gsap.registerPlugin(ScrollTrigger);
-
-const SKILLS = [
-  { name: "HTML", Icon: SiHtml5, color: "#e34f26" },
-  { name: "CSS", Icon: SiCss3, color: "#1572b6" },
-  { name: "JavaScript", Icon: SiJavascript, color: "#f7df1e" },
-  { name: "TypeScript", Icon: SiTypescript, color: "#3178c6" },
-  { name: "React", Icon: SiReact, color: "#61dafb" },
-  { name: "Next.js", Icon: SiNextdotjs, color: "#ffffff" },
-  { name: "Three.js", Icon: SiThreedotjs, color: "#ffffff" },
-  { name: "GSAP", Icon: SiGreensock, color: "#88ce02" },
-  { name: "Tailwind CSS", Icon: SiTailwindcss, color: "#38bdf8" },
-  { name: "Node.js", Icon: SiNodedotjs, color: "#3c873a" },
-];
-
-export default function Skills() {
-  const gridRef = useRef<HTMLDivElement>(null);
-
   useEffect(() => {
     const ctx = gsap.context(() => {
       gsap.from(".skill-card", {
